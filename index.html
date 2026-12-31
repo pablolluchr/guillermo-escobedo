@@ -7,32 +7,69 @@
 <meta name="theme-color" content="#0B0A09">
 <title>Guillermo Escobedo — Guionista</title>
 <meta name="description" content="Guillermo Escobedo, guionista. Premio ALMA 2026 al mejor guion de serie diaria. Sueños de Libertad, Mía es la Venganza, Mercado Central.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://guillermoescobedo.es/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Guillermo Escobedo">
 <meta property="og:title" content="Guillermo Escobedo — Guionista">
 <meta property="og:description" content="Guionista de ficción diaria y cine. Premio ALMA 2026 al mejor guion de serie diaria. Sueños de Libertad, Mía es la Venganza, Mercado Central.">
 <meta property="og:url" content="https://guillermoescobedo.es/">
-<meta property="og:image" content="https://guillermoescobedo.es/img/guille.jpg">
+<meta property="og:image" content="https://guillermoescobedo.es/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Guillermo Escobedo",
-  "alternateName": "Guillermo Escobedo Palma",
-  "jobTitle": "Guionista",
-  "url": "https://guillermoescobedo.es/",
-  "image": "https://guillermoescobedo.es/img/guille.jpg",
-  "description": "Guionista de ficción diaria y cine. Guionista de plató en Sueños de Libertad. Premio ALMA 2026 al mejor guion de serie diaria.",
-  "alumniOf": {"@type": "EducationalOrganization", "name": "ECAM", "url": "https://ecam.es"},
-  "award": "Premio ALMA 2026 al mejor guion de serie diaria",
-  "homeLocation": {"@type": "Place", "name": "Madrid"},
-  "sameAs": [
-    "https://www.imdb.com/es-es/name/nm10994078/",
-    "https://www.linkedin.com/in/guillermo-escobedo-413203168/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://guillermoescobedo.es/#web",
+      "name": "Guillermo Escobedo",
+      "url": "https://guillermoescobedo.es/",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://guillermoescobedo.es/#pagina",
+      "url": "https://guillermoescobedo.es/",
+      "name": "Guillermo Escobedo — Guionista",
+      "isPartOf": {
+        "@id": "https://guillermoescobedo.es/#web"
+      },
+      "mainEntity": {
+        "@id": "https://guillermoescobedo.es/#persona"
+      },
+      "primaryImageOfPage": "https://guillermoescobedo.es/img/guille.jpg"
+    },
+    {
+      "@type": "Person",
+      "name": "Guillermo Escobedo",
+      "alternateName": "Guillermo Escobedo Palma",
+      "jobTitle": "Guionista",
+      "url": "https://guillermoescobedo.es/",
+      "image": "https://guillermoescobedo.es/img/guille.jpg",
+      "description": "Guionista de ficción diaria y cine. Guionista de plató en Sueños de Libertad. Premio ALMA 2026 al mejor guion de serie diaria.",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "ECAM",
+        "url": "https://ecam.es"
+      },
+      "award": "Premio ALMA 2026 al mejor guion de serie diaria",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Madrid"
+      },
+      "sameAs": [
+        "https://www.imdb.com/es-es/name/nm10994078/",
+        "https://www.linkedin.com/in/guillermo-escobedo-413203168/"
+      ],
+      "@id": "https://guillermoescobedo.es/#persona"
+    }
   ]
 }
 </script>
@@ -131,14 +168,13 @@ h2 i{font-style:italic;font-weight:300}
 .arc i{font-style:normal;color:var(--gris);margin:0 8px}
 
 /* ---------- cortos ---------- */
-.corto-feat{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center;margin-bottom:64px}
-@media(max-width:820px){.corto-feat{grid-template-columns:1fr;gap:28px}}
-.corto-feat h3{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.05}
+.corto-feat{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;margin-bottom:84px}
+.corto-feat .cartel{display:block;width:100%;height:auto}
+.corto-feat .still{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:44px}
+@media(max-width:820px){.corto-feat{grid-template-columns:1fr;gap:32px;margin-bottom:64px}.corto-feat .still{margin-top:32px}}
+.corto-feat h3{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.4vw,64px);line-height:1}
 .corto-feat h3 i{font-style:italic;font-weight:300}
 .corto-feat p{color:var(--gris);font-size:14.5px;margin-bottom:20px}
-.corto-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.corto-gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.corto-gal img:first-child{grid-column:1/-1;aspect-ratio:16/9}
 a.ext{color:var(--hueso);text-decoration:none;font-size:12.5px;font-family:var(--mono);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--gris);padding-bottom:3px;transition:border-color .25s}
 a.ext:hover{border-color:var(--hueso)}
 .cortos-head{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linea);padding-top:22px;margin-bottom:22px}
@@ -298,7 +334,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
         </div>
       </div>
       <div class="serie-info">
-        <h3>Sueños de Libertad <span class="laurel win">Premio ALMA 2026</span></h3>
+        <h3>Sueños de Libertad <span class="laurel win">Premio ALMA 2026</span> <span class="laurel">Nominado Iris 2026</span></h3>
         <div class="credit">T1–T4 · Guionista de plató · Diagonal TV y Atresmedia · Dir. Joan Noguera · 2023 — actualidad</div>
         <p>Guionista de plató desde el capítulo 1 de la serie líder de la sobremesa. Cuatro temporadas — y las que vienen. Por la T2, <strong>ganador del Premio ALMA al mejor guion de serie diaria</strong>.</p>
       </div>
@@ -346,16 +382,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
     <p class="sec-note">Ocho cortometrajes como guionista — dos de ellos, además, dirigidos por él.</p>
 
     <div class="corto-feat">
-      <div>
+      <img class="cartel" src="img/noches-frias.jpg" width="1100" height="1571" alt="Cartel de Noches Frías, cortometraje de Carlos J. Suárez y Guillermo Escobedo, con Mina El Hammani e Ibrahim Al Shami">
+      <div class="feat-txt">
         <h3>Noches <i>Frías</i></h3>
         <div class="credit">Guion y dirección · Jarana Films y El Paco te produce · 2026</div>
         <p>Su proyecto más personal hasta la fecha, protagonizado por <strong style="color:var(--hueso);font-weight:400">Mina El Hammani</strong> e <strong style="color:var(--hueso);font-weight:400">Ibrahim Al Shami</strong>. El guion, coescrito con Carlos Suárez, fue finalista de la convocatoria DAMA Cortos.</p>
         <a class="ext" href="https://byjarana.com/finaliza-el-rodaje-de-noches-frias-protagonizado-por-mina-el-hammani-y-ibrahim-al-shami/" target="_blank" rel="noopener">Leer sobre el rodaje</a>
-      </div>
-      <div class="corto-gal">
-        <img src="img/set.jpg" alt="Rodaje de Noches Frías">
-        <img src="img/mesa.jpg" alt="Equipo de Noches Frías revisando una escena">
-        <img src="img/claqueta.jpg" alt="Claqueta del rodaje de Noches Frías">
+        <img class="still" src="img/mesa.jpg" alt="Guillermo Escobedo repasa una escena con el equipo de Noches Frías" loading="lazy">
       </div>
     </div>
 
@@ -433,6 +466,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
     <div class="slug">INT. RECONOCIMIENTOS — GALA</div>
     <h2>Reconocimientos</h2>
     <div class="awards">
+      <div class="award"><span><b>Premios Iris 2026</b><span class="det">Mejor guion de ficción · Sueños de Libertad T4</span></span><span class="res">Nominado</span></div>
       <div class="award"><span><b>Premios ALMA 2026</b><span class="det">Mejor guion de serie diaria · Sueños de Libertad T2</span></span><span class="res win">Ganador</span></div>
       <div class="award"><span><b>Premios ALMA 2021</b><span class="det">Mejor guion de serie diaria · Mercado Central T2</span></span><span class="res">Nominado</span></div>
       <div class="award"><span><b>Chainsaw Festival (California) 2020</b><span class="det">Mejor guion original · Un Mal Menor</span></span><span class="res win">Ganador</span></div>
